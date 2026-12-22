@@ -1,0 +1,8 @@
+polars==1.44.2
+pyarrow==24.0.0
+scikit-learn==1.10.0
+catboost==1.2.10
+xgboost-cpu==3.4.1
+lightgbm==4.7.0
+optuna==4.9.0
+shap==0.54.1
